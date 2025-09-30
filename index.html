@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>T1_058</title>
+    </head>
+    <body>
+        <h1>Konversi Suhu - T1_058</h1>
+        <label for="suhu">Masukkan Suhu : </label>
+        <input type="number" id="suhu" />
+        <script src="T1_058.js"></script>
+
+        <label for="konversi">Pilih Konversi</label>
+        <select id="konversi">
+            <option value="cf">Celcius -> Fahrenheit</option>
+            <option value="cr">Celcius -> Reamur</option>
+            <option value="fc">Fahrenheit -> Celcius</option>
+            <option value="fr">Fahrenheit -> Reamur</option>
+            <option value="rc">Reamur -> Celcius</option>
+            <option value="rf">Reamur -> Fahrenheit</option>
+        </select>
+
+        <button onclick="konversiSuhu()">Konversi</button>
+        <h3>Hasil :</h3>
+        <div id="hasil"></div>
+    </body>
+</html>
